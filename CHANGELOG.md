@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.8](https://github.com/go-mailx/mailx-ses/compare/v1.1.7...v1.1.8) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#73](https://github.com/go-mailx/mailx-ses/issues/73)) ([4150f96](https://github.com/go-mailx/mailx-ses/commit/4150f962de017d166d3633ff5f83817e60d49caf))
+
 ## [1.1.7](https://github.com/go-mailx/mailx-ses/compare/v1.1.6...v1.1.7) (2026-11-26)
 
 
