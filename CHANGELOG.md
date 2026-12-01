@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.9](https://github.com/go-mailx/mailx-ses/compare/v1.1.8...v1.1.9) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#75](https://github.com/go-mailx/mailx-ses/issues/75)) ([04786ba](https://github.com/go-mailx/mailx-ses/commit/04786ba29d2f1fb34625feec32ad12916d0eaf73))
+* **deps:** update module github.com/aws/smithy-go to v1.28.12 ([#72](https://github.com/go-mailx/mailx-ses/issues/72)) ([153bff3](https://github.com/go-mailx/mailx-ses/commit/153bff3b46f235211854df384af05aa550012eb4))
+
 ## [1.1.8](https://github.com/go-mailx/mailx-ses/compare/v1.1.7...v1.1.8) (2026-11-30)
 
 
