@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.10](https://github.com/go-mailx/mailx-ses/compare/v1.1.9...v1.1.10) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#77](https://github.com/go-mailx/mailx-ses/issues/77)) ([0d8d1a9](https://github.com/go-mailx/mailx-ses/commit/0d8d1a9e2a7db4ae42bc2f2fdc80f5158e517f3d))
+* **deps:** update module go.opentelemetry.io/contrib/instrumentation/github.com/aws/aws-sdk-go-v2/otelaws to v0.73.0 ([#79](https://github.com/go-mailx/mailx-ses/issues/79)) ([9aa9956](https://github.com/go-mailx/mailx-ses/commit/9aa9956cd4f77f91176ebd468a2b230ea315aa24))
+
 ## [1.1.9](https://github.com/go-mailx/mailx-ses/compare/v1.1.8...v1.1.9) (2026-12-01)
 
 
