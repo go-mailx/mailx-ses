@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.11](https://github.com/go-mailx/mailx-ses/compare/v1.1.10...v1.1.11) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#81](https://github.com/go-mailx/mailx-ses/issues/81)) ([bcc3017](https://github.com/go-mailx/mailx-ses/commit/bcc30174a9b7e4859783f0c58be01a928911da84))
+
+
+### Other
+
+* **deps:** update dependency go to v1.27.5 ([#82](https://github.com/go-mailx/mailx-ses/issues/82)) ([825e1e1](https://github.com/go-mailx/mailx-ses/commit/825e1e1830b8c0a2b5df47142888501de4066897))
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([#83](https://github.com/go-mailx/mailx-ses/issues/83)) ([1155bf7](https://github.com/go-mailx/mailx-ses/commit/1155bf7020c1262ca5feb0f5088c0cf522b8ef09))
+
 ## [1.1.10](https://github.com/go-mailx/mailx-ses/compare/v1.1.9...v1.1.10) (2026-12-07)
 
 
