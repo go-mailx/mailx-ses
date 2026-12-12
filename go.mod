@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.29
 	github.com/aws/aws-sdk-go-v2/service/sesv2 v1.81.0
-	github.com/aws/smithy-go v1.29.0
+	github.com/aws/smithy-go v1.30.0
 	github.com/go-mailx/mailx v1.1.0
 	go.opentelemetry.io/contrib/instrumentation/github.com/aws/aws-sdk-go-v2/otelaws v0.73.0
 )
