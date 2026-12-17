@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.16](https://github.com/go-mailx/mailx-ses/compare/v1.1.15...v1.1.16) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/sesv2 to v1.83.0 ([#98](https://github.com/go-mailx/mailx-ses/issues/98)) ([239e5e2](https://github.com/go-mailx/mailx-ses/commit/239e5e243efbccc3e6de929e61f094439fd58dfa))
+* **deps:** update module github.com/aws/smithy-go to v1.31.1 ([#93](https://github.com/go-mailx/mailx-ses/issues/93)) ([a98d7a4](https://github.com/go-mailx/mailx-ses/commit/a98d7a4d05588f726033a0feb0d8f3deccead3ee))
+
 ## [1.1.15](https://github.com/go-mailx/mailx-ses/compare/v1.1.14...v1.1.15) (2026-12-16)
 
 
